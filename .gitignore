@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Build outputs
+build/
+dist/
+*.log
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# React specific
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
+*.zip
+
+# Database files (if sensitive)
+# Uncomment if db.json contains sensitive data
+# PROJECT/db.json
+
